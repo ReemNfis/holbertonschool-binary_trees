@@ -21,3 +21,4 @@ Binary tree functions in C.
 | `12-binary_tree_leaves.c` | Counts the leaves in a binary tree |
 | `13-binary_tree_nodes.c` | Counts the nodes with at least 1 child |
 | `14-binary_tree_balance.c` | Measures the balance factor of a binary tree |
+| `15-binary_tree_is_full.c` | Checks if a binary tree is full |
