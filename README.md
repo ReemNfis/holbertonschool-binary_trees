@@ -6,3 +6,4 @@ Binary tree functions in C.
 |------|-------------|
 | `binary_trees.h` | Structs and prototypes |
 | `0-binary_tree_node.c` | Creates a binary tree node |
+| `1-binary_tree_insert_left.c` | Inserts a node as the left-child of another node |
